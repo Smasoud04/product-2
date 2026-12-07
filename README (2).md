@@ -165,6 +165,4 @@ ChatGPT assisted with planning and code review, as well as drafting documentatio
 
 For a future iteration, I would prioritize secure shared storage, reliable backups, dedicated invoice tracking and end-to-end testing before using the system with real customer information. I would also measure lookup times before and after introducing the CRM to evaluate its impact.
 
-## Project Setup Notes
 
-The full application uses Node.js 22+ and pnpm per `package.json`. It may require the original Sites/Cloudflare hosting environment, installed dependencies, D1 database configuration and migration `drizzle/0002_warranty_tracking.sql`. Never commit real customer records, passwords, keys or `.env` files. `README.md` is the submission specification, not proof that the production deployment is finished.
