@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1789613386604,
+      "tag": "0000_curly_carnage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1789664034279,
+      "tag": "0001_kind_unicorn",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796500000000,
+      "tag": "0002_warranty_tracking",
+      "breakpoints": true
+    }
+  ]
+}
