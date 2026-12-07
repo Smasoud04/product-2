@@ -137,7 +137,24 @@ node --experimental-strip-types --test tests/warranty.test.mjs
 
 At the time of review, **3/3 focused tests passed**. This does not prove the full hosted application works. The full build, migration and manager authentication still require setup and end-to-end testing.
 
-**Demo evidence to add:** [1–3 screenshots or a short screen recording showing a search, repair history and warranty result]
+### Demo screenshots
+
+The screenshots below were captured from the standalone browser-based demo using fictional records.
+
+![CRM dashboard](screenshots/crm-dashboard.png)
+
+![Customer records](screenshots/crm-customer-search.png)
+
+![Repair history](screenshots/crm-repair-history.png)
+
+![Warranty tracking](screenshots/crm-warranty-tracking.png)
+
+### Verification performed
+
+- **React/backend source:** The project includes `app/`, `components/`, `lib/`, `db/`, `drizzle/`, `tests/`, and `package.json`.
+- **Focused Node tests:** `node --experimental-strip-types --test tests/warranty.test.mjs` passed all three tests.
+- **Standalone browser demo:** Tested in headless Chromium: opening the dashboard, loading fictional data, displaying customers and repair orders, showing active and expired warranties, creating a customer, and searching by normalized phone number. No uncaught JavaScript errors were observed during the tested interactions.
+- **Testing limitation:** The test runner blocked normal local-page navigation, so UI interactions were tested with the HTML inserted into a browser page and an in-memory storage substitute. Persistence through normal browser `localStorage`, deployment, authentication, database migrations, and the full React/backend integration have **not** been verified end-to-end. The demo should use fictional records only.
 
 ## 10. Partner Feedback
 
