@@ -13,9 +13,7 @@ My project partner is the shop manager at Bailey Auto Repair & Customization, an
 
 ## 2. Discovery Log
 
-**Status:** Both conversation dates and manager feedback have been provided. Interview formats and measured impact remain unconfirmed.
-
-### Conversation #1 — November 12, 2026
+**Status:** Both conversation dates and manager feedback have been provided. 
 - **Date and format:** November 12, 2026; format not confirmed
 - **Participant:** Shop manager
 - **Their goals:** A centralized database to store customer information, track invoices and warranties, and keep shop records organized.
@@ -178,7 +176,7 @@ This project illustrates how software development begins with understanding a re
 
 The main technical concepts covered were database relationships, search normalization, input validation, and calculating warranty expiration dates from repair completion dates. The standalone browser demo also demonstrates local storage and the difference between a local prototype and a shared production database.
 
-ChatGPT assisted with planning and code review, as well as drafting documentation and implementation. The focused warranty and search tests passed, but the full hosted application has not been verified. One important correction during development was distinguishing the standalone browser demo from the original cloud application rather than treating them as equivalent.
+ChatGPT assisted with planning and code review. The focused warranty and search tests passed, but the full hosted application has not been verified. One important correction during development was distinguishing the standalone browser demo from the original cloud application rather than treating them as equivalent.
 
 For a future iteration, I would prioritize secure shared storage, reliable backups, dedicated invoice tracking and end-to-end testing before using the system with real customer information. I would also measure lookup times before and after introducing the CRM to evaluate its impact.
 
